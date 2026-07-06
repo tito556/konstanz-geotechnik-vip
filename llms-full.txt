@@ -1,0 +1,48 @@
+# Geotechnik — Konstanz
+
+> Geotechnical engineering services in Konstanz, Deutschland.
+
+## Services
+- [Anker](https://konstanz.geotechnik.vip/anker/)
+- [Atterberg Grenzen](https://konstanz.geotechnik.vip/atterberg-grenzen/)
+- [Aushub](https://konstanz.geotechnik.vip/aushub/)
+- [Bodenplatten](https://konstanz.geotechnik.vip/bodenplatten/)
+- [Bodenverbesserung](https://konstanz.geotechnik.vip/bodenverbesserung/)
+- [Boschungsstabilitat](https://konstanz.geotechnik.vip/boschungsstabilitat/)
+- [Cbr Strasse](https://konstanz.geotechnik.vip/cbr-strasse/)
+- [Erdbebenisolierung](https://konstanz.geotechnik.vip/erdbebenisolierung/)
+- [Flexibler Belag](https://konstanz.geotechnik.vip/flexibler-belag/)
+- [Fundamente](https://konstanz.geotechnik.vip/fundamente/)
+- [Geophysik](https://konstanz.geotechnik.vip/geophysik/)
+- [Grundungen](https://konstanz.geotechnik.vip/grundungen/)
+- [Hange](https://konstanz.geotechnik.vip/hange/)
+- [In Situ Durchlassigkeit](https://konstanz.geotechnik.vip/in-situ-durchlassigkeit/)
+- [Injektionen](https://konstanz.geotechnik.vip/injektionen/)
+- [Korngrossenanalyse](https://konstanz.geotechnik.vip/korngrossenanalyse/)
+- [Labor](https://konstanz.geotechnik.vip/labor/)
+- [Labor In Situ](https://konstanz.geotechnik.vip/labor-in-situ/)
+- [Masw](https://konstanz.geotechnik.vip/masw/)
+- [Pfahle](https://konstanz.geotechnik.vip/pfahle/)
+- [Plattendruckversuch](https://konstanz.geotechnik.vip/plattendruckversuch/)
+- [Ruttelverdichtung](https://konstanz.geotechnik.vip/ruttelverdichtung/)
+- [Sandkegel Dichte](https://konstanz.geotechnik.vip/sandkegel-dichte/)
+- [Schurfgruben](https://konstanz.geotechnik.vip/schurfgruben/)
+- [Seismik](https://konstanz.geotechnik.vip/seismik/)
+- [Seismische Mikrozonierung](https://konstanz.geotechnik.vip/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://konstanz.geotechnik.vip/seismische-refraktion/)
+- [Spt Bohrung](https://konstanz.geotechnik.vip/spt-bohrung/)
+- [Starrer Belag](https://konstanz.geotechnik.vip/starrer-belag/)
+- [Strassenbau](https://konstanz.geotechnik.vip/strassenbau/)
+- [Stutzmauern](https://konstanz.geotechnik.vip/stutzmauern/)
+- [Tiefe Aushube](https://konstanz.geotechnik.vip/tiefe-aushube/)
+- [Triaxialversuch](https://konstanz.geotechnik.vip/triaxialversuch/)
+- [Untersuchung](https://konstanz.geotechnik.vip/untersuchung/)
+- [Verflussigung](https://konstanz.geotechnik.vip/verflussigung/)
+- [Widerstand](https://konstanz.geotechnik.vip/widerstand/)
+
+## Contact
+- Website: https://konstanz.geotechnik.vip/
+
+## About
+This site provides geotechnical engineering services in Konstanz, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
